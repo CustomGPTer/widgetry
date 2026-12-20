@@ -1,14 +1,12 @@
-Fixes and accuracy improvements across the widgets.
-- Speed Dial no longer stops working when every name is removed.
-- Widgets keep drawing even if one part of a design hits a problem, and restoring widgets after a phone change is safer.
-- Handy Codes: Floodline number corrected to 0345 988 1188.
-- Solstice Countdown and Season Wheel now give equinox and solstice times to the minute.
-- Moonrise and moonset times now match the almanac, and Dark Sky Meter shows "Moonlit sky" when a bright moon is up.
-- Eclipse Countdown only lists eclipses you can see from the UK.
-- Weight Trend in stones and pounds rounds properly and shows the change in stones too.
-- Bird of the Day only shows birds that are in Britain that month.
-- Earth Day Clock uses the latest geological time scale.
-- UK Bank Holidays names match GOV.UK when Christmas falls on a Sunday.
-- Wording tidied on Noise Dose, Meteor Showers, Moon Feature, Fossil of the Day, Fact of the Day, Word of the Day, riddles and jokes.
+Every widget now looks right at any size, with large text, and more facts checked.
+- Text always fits: if your launcher makes a widget narrower or taller than usual, or you use large text, words are made a little smaller instead of being cut off or running into each other.
+- Fixed overlapping text on Close Season, Gratitude, Song Idea, Mood Check-in, Moonrise & Moonset, Country Counter, Holiday Countdown, Team Maker, Mix Ratios, Day-rate Earnings, HAVS Points, Screen Time, Hangman, Spend Today, Birthdays, Habit Dots, Spelling List, Catch Log, Hours to Friday, Sleep Calculator, Days Without Incident, Meteor Showers, Opening of the Day and Toolbox Talk.
+- Chess Board fits any widget shape and still lines up with your taps.
+- Polaroid Clock keeps its instant-photo shape, so the time is never cut off.
+- Stacked Clock digits no longer run into the date with large text.
+- Barometer Forecast uses the Met Office's bands for rising and falling pressure.
+- Solunar Times shows the Moon's real overhead and underfoot times.
+- Light Meter tells outdoor daylight from direct sunlight.
+- Search Tricks: the "leave out a word" example now uses a plain hyphen.
 Needs Android 12 or later.
 Download: https://torusapps.com/widgetry/
