@@ -2,7 +2,7 @@
 
 <h1 align="center">Widgetry</h1>
 
-<p align="center"><b>275 home-screen widgets, each with its own hand-made look.</b><br>A free Android app. No adverts, no tracking.</p>
+<p align="center"><b>416 home-screen widgets, each with its own hand-made look.</b><br>A free Android app. No adverts, no tracking.</p>
 
 <p align="center"><a href="https://torusapps.com/widgetry/"><b>Download Widgetry APK</b></a> &nbsp;·&nbsp; <a href="https://torusapps.com/apps/">All Torus apps</a> &nbsp;·&nbsp; <a href="https://torusapps.com/widgetry/privacy/">Privacy policy</a></p>
 
@@ -10,7 +10,7 @@
 
 ## About Widgetry
 
-Widgetry is an app made of widgets. Browse 275 designs in a live gallery, set each one up in a few taps and add it to your home screen. Every widget has its own look: no shared template, no recoloured copies. There's a search box, category chips, favourites and a list of the widgets you've placed.
+Widgetry is an app made of widgets. Browse 416 designs in a live gallery, set each one up in a few taps and add it to your home screen. Every widget has its own look: no shared template, no recoloured copies. There's a search box, category chips, favourites and a list of the widgets you've placed.
 
 ### What's inside
 
